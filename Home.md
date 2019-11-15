@@ -1,4 +1,4 @@
-Documentació
+Documentació Component Horitzontal PAYMENTIB
 =======
 Fitxer   | Descripci&oacute;
 -------- | -----------------
